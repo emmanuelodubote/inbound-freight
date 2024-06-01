@@ -1,0 +1,81 @@
+lane_id,vendor_id,vendor,origin_city,origin_lat,origin_lon,dc,dc_city,dc_lat,dc_lon,miles,ftl_rate_per_mile,ftl_contract_cost,ltl_cwt,ltl_min,breakeven_lbs
+V101-MEM,V101,Redbud Foods,"Chicago, IL",41.88,-87.63,MEM,"Memphis, TN",35.15,-90.05,570,2.5547,1456.17,18.3472,185.0,7937.0
+V101-OKC,V101,Redbud Foods,"Chicago, IL",41.88,-87.63,OKC,"Oklahoma City, OK",35.47,-97.52,817,2.4276,1983.38,22.8613,185.0,8676.0
+V102-OKC,V102,Harvest Row Canning,"Minneapolis, MN",44.98,-93.27,OKC,"Oklahoma City, OK",35.47,-97.52,819,2.5956,2125.79,22.2213,185.0,9566.0
+V102-SHV,V102,Harvest Row Canning,"Minneapolis, MN",44.98,-93.27,SHV,"Shreveport, LA",32.53,-93.75,1016,2.496,2535.97,26.2066,185.0,9677.0
+V103-OKC,V103,Silver Prairie Bakery,"Kansas City, MO",39.1,-94.58,OKC,"Oklahoma City, OK",35.47,-97.52,352,2.909,1023.96,15.1652,185.0,6752.0
+V103-MEM,V103,Silver Prairie Bakery,"Kansas City, MO",39.1,-94.58,MEM,"Memphis, TN",35.15,-90.05,436,2.9518,1286.98,15.4891,185.0,8309.0
+V104-OKC,V104,Copper Kettle Provisions,"Omaha, NE",41.26,-95.94,OKC,"Oklahoma City, OK",35.47,-97.52,483,2.6825,1295.66,15.5896,185.0,8311.0
+V104-DAL,V104,Copper Kettle Provisions,"Omaha, NE",41.26,-95.94,DAL,"Dallas, TX",32.78,-96.8,694,2.6594,1845.63,21.2848,185.0,8671.0
+V105-ABQ,V105,Juniper Ridge Mills,"Denver, CO",39.74,-104.99,ABQ,"Albuquerque, NM",35.08,-106.65,395,2.9449,1163.22,15.2429,185.0,7631.0
+V105-LIT,V105,Juniper Ridge Mills,"Denver, CO",39.74,-104.99,LIT,"Little Rock, AR",34.75,-92.29,918,2.5455,2336.78,25.0976,185.0,9311.0
+V106-MEM,V106,Blue Mesa Snacks,"Atlanta, GA",33.75,-84.39,MEM,"Memphis, TN",35.15,-90.05,397,2.8657,1137.7,16.2546,185.0,6999.0
+V106-LIT,V106,Blue Mesa Snacks,"Atlanta, GA",33.75,-84.39,LIT,"Little Rock, AR",34.75,-92.29,538,2.8376,1526.61,18.3706,185.0,8310.0
+V107-MEM,V107,Oak Hollow Dairy,"Nashville, TN",36.16,-86.78,MEM,"Memphis, TN",35.15,-90.05,232,3.2874,950.0,11.9476,185.0,7951.0
+V107-OKC,V107,Oak Hollow Dairy,"Nashville, TN",36.16,-86.78,OKC,"Oklahoma City, OK",35.47,-97.52,712,2.6401,1879.77,21.2495,185.0,8846.0
+V108-ABQ,V108,Sunfield Packing,"Fresno, CA",36.74,-119.79,ABQ,"Albuquerque, NM",35.08,-106.65,877,2.4458,2144.95,24.1142,185.0,8895.0
+V108-SAT,V108,Sunfield Packing,"Fresno, CA",36.74,-119.79,SAT,"San Antonio, TX",29.42,-98.49,1568,2.3163,3631.91,33.621,185.0,10803.0
+V109-ABQ,V109,Lakeshore Beverages,"Salinas, CA",36.68,-121.66,ABQ,"Albuquerque, NM",35.08,-106.65,999,2.3758,2373.47,26.4543,185.0,8972.0
+V109-DAL,V109,Lakeshore Beverages,"Salinas, CA",36.68,-121.66,DAL,"Dallas, TX",32.78,-96.8,1691,2.2772,3850.81,33.4051,185.0,11528.0
+V110-ABQ,V110,High Plains Produce,"Boise, ID",43.62,-116.2,ABQ,"Albuquerque, NM",35.08,-106.65,919,2.561,2353.52,25.4905,185.0,9233.0
+V110-OKC,V110,High Plains Produce,"Boise, ID",43.62,-116.2,OKC,"Oklahoma City, OK",35.47,-97.52,1345,2.3241,3125.86,30.5475,185.0,10233.0
+V111-MEM,V111,Cedar Gate Foods,"Green Bay, WI",44.51,-88.02,MEM,"Memphis, TN",35.15,-90.05,774,2.6285,2034.49,21.1139,185.0,9636.0
+V111-SHV,V111,Cedar Gate Foods,"Green Bay, WI",44.51,-88.02,SHV,"Shreveport, LA",32.53,-93.75,1042,2.3355,2433.57,27.1151,185.0,8975.0
+V112-MEM,V112,Willow Creek Canning,"Battle Creek, MI",42.32,-85.18,MEM,"Memphis, TN",35.15,-90.05,661,2.6806,1771.87,18.7494,185.0,9450.0
+V112-SHV,V112,Willow Creek Canning,"Battle Creek, MI",42.32,-85.18,SHV,"Shreveport, LA",32.53,-93.75,971,2.4572,2385.92,23.1074,185.0,10325.0
+V113-MEM,V113,Iron Range Bakery,"Columbus, OH",39.96,-83.0,MEM,"Memphis, TN",35.15,-90.05,601,2.6305,1580.94,19.6183,185.0,8058.0
+V113-SHV,V113,Iron Range Bakery,"Columbus, OH",39.96,-83.0,SHV,"Shreveport, LA",32.53,-93.75,930,2.3729,2206.77,23.4493,185.0,9411.0
+V114-MEM,V114,Sandhill Provisions,"Harrisburg, PA",40.27,-76.88,MEM,"Memphis, TN",35.15,-90.05,945,2.4263,2292.83,24.9248,185.0,9199.0
+V114-SHV,V114,Sandhill Provisions,"Harrisburg, PA",40.27,-76.88,SHV,"Shreveport, LA",32.53,-93.75,1271,2.466,3134.23,31.0316,185.0,10100.0
+V115-MEM,V115,Coral Bay Mills,"Charlotte, NC",35.23,-80.84,MEM,"Memphis, TN",35.15,-90.05,613,2.6857,1646.36,19.8949,185.0,8275.0
+V115-HOU,V115,Coral Bay Mills,"Charlotte, NC",35.23,-80.84,HOU,"Houston, TX",29.76,-95.37,1093,2.3887,2610.82,25.2459,185.0,10342.0
+V116-MEM,V116,Maple Run Snacks,"Jacksonville, FL",30.33,-81.66,MEM,"Memphis, TN",35.15,-90.05,696,2.4394,1697.8,21.5572,185.0,7876.0
+V116-HOU,V116,Maple Run Snacks,"Jacksonville, FL",30.33,-81.66,HOU,"Houston, TX",29.76,-95.37,968,2.3719,2296.04,26.0547,185.0,8812.0
+V117-MEM,V117,Granite Peak Dairy,"Tampa, FL",27.95,-82.46,MEM,"Memphis, TN",35.15,-90.05,789,2.5914,2044.62,21.106,185.0,9687.0
+V117-LIT,V117,Granite Peak Dairy,"Tampa, FL",27.95,-82.46,LIT,"Little Rock, AR",34.75,-92.29,880,2.3701,2085.7,24.199,185.0,8619.0
+V118-SHV,V118,Bramble Packing,"New Orleans, LA",29.95,-90.07,SHV,"Shreveport, LA",32.53,-93.75,332,3.053,1013.58,14.5449,185.0,6969.0
+V118-HOU,V118,Bramble Packing,"New Orleans, LA",29.95,-90.07,HOU,"Houston, TX",29.76,-95.37,375,2.8871,1082.66,15.9109,185.0,6805.0
+V119-MEM,V119,Stonebridge Beverages,"St. Louis, MO",38.63,-90.2,MEM,"Memphis, TN",35.15,-90.05,284,3.292,950.0,12.8959,185.0,7367.0
+V119-SHV,V119,Stonebridge Beverages,"St. Louis, MO",38.63,-90.2,SHV,"Shreveport, LA",32.53,-93.75,550,2.5351,1394.3,17.2375,185.0,8089.0
+V120-MEM,V120,Meadowlark Produce,"Indianapolis, IN",39.77,-86.16,MEM,"Memphis, TN",35.15,-90.05,453,2.7954,1266.33,16.8493,185.0,7516.0
+V120-LIT,V120,Meadowlark Produce,"Indianapolis, IN",39.77,-86.16,LIT,"Little Rock, AR",34.75,-92.29,570,2.6648,1518.96,18.1061,185.0,8389.0
+V121-MEM,V121,Redbud Foods,"Louisville, KY",38.25,-85.76,MEM,"Memphis, TN",35.15,-90.05,377,2.9882,1126.57,14.253,185.0,7904.0
+V121-LIT,V121,Redbud Foods,"Louisville, KY",38.25,-85.76,LIT,"Little Rock, AR",34.75,-92.29,514,2.8195,1449.24,16.7278,185.0,8664.0
+V122-OKC,V122,Harvest Row Canning,"Des Moines, IA",41.59,-93.62,OKC,"Oklahoma City, OK",35.47,-97.52,557,2.792,1555.17,16.6098,185.0,9363.0
+V122-SHV,V122,Harvest Row Canning,"Des Moines, IA",41.59,-93.62,SHV,"Shreveport, LA",32.53,-93.75,739,2.6746,1976.53,21.4171,185.0,9229.0
+V123-OKC,V123,Silver Prairie Bakery,"Wichita, KS",37.69,-97.34,OKC,"Oklahoma City, OK",35.47,-97.52,181,3.8268,950.0,12.3156,185.0,7714.0
+V123-LIT,V123,Silver Prairie Bakery,"Wichita, KS",37.69,-97.34,LIT,"Little Rock, AR",34.75,-92.29,410,2.8795,1180.61,14.6103,185.0,8081.0
+V124-OKC,V124,Copper Kettle Provisions,"Lubbock, TX",33.58,-101.86,OKC,"Oklahoma City, OK",35.47,-97.52,330,2.9942,988.1,15.2972,185.0,6459.0
+V124-ABQ,V124,Copper Kettle Provisions,"Lubbock, TX",33.58,-101.86,ABQ,"Albuquerque, NM",35.08,-106.65,345,2.8509,983.57,14.8336,185.0,6631.0
+V125-ABQ,V125,Juniper Ridge Mills,"El Paso, TX",31.76,-106.49,ABQ,"Albuquerque, NM",35.08,-106.65,271,3.3287,950.0,12.6399,185.0,7516.0
+V125-SAT,V125,Juniper Ridge Mills,"El Paso, TX",31.76,-106.49,SAT,"San Antonio, TX",29.42,-98.49,593,2.6347,1562.36,19.3723,185.0,8065.0
+V126-ABQ,V126,Blue Mesa Snacks,"Phoenix, AZ",33.45,-112.07,ABQ,"Albuquerque, NM",35.08,-106.65,389,2.7521,1070.55,14.3113,185.0,7480.0
+V126-OKC,V126,Blue Mesa Snacks,"Phoenix, AZ",33.45,-112.07,OKC,"Oklahoma City, OK",35.47,-97.52,991,2.3454,2324.33,26.6202,185.0,8731.0
+V127-ABQ,V127,Oak Hollow Dairy,"Salt Lake City, UT",40.76,-111.89,ABQ,"Albuquerque, NM",35.08,-106.65,572,2.7541,1575.34,18.455,185.0,8536.0
+V127-SAT,V127,Oak Hollow Dairy,"Salt Lake City, UT",40.76,-111.89,SAT,"San Antonio, TX",29.42,-98.49,1283,2.2672,2908.81,27.6758,185.0,10510.0
+V128-ABQ,V128,Sunfield Packing,"Sacramento, CA",38.58,-121.49,ABQ,"Albuquerque, NM",35.08,-106.65,1008,2.471,2490.77,24.3832,185.0,10215.0
+V128-OKC,V128,Sunfield Packing,"Sacramento, CA",38.58,-121.49,OKC,"Oklahoma City, OK",35.47,-97.52,1576,2.2579,3558.52,31.637,185.0,11248.0
+V129-ABQ,V129,Lakeshore Beverages,"Portland, OR",45.52,-122.68,ABQ,"Albuquerque, NM",35.08,-106.65,1306,2.285,2984.23,31.6053,185.0,9442.0
+V129-OKC,V129,Lakeshore Beverages,"Portland, OR",45.52,-122.68,OKC,"Oklahoma City, OK",35.47,-97.52,1752,2.3973,4200.04,38.4198,185.0,10932.0
+V130-ABQ,V130,High Plains Produce,"Yakima, WA",46.6,-120.51,ABQ,"Albuquerque, NM",35.08,-106.65,1266,2.321,2938.44,27.8053,185.0,10568.0
+V130-SAT,V130,High Plains Produce,"Yakima, WA",46.6,-120.51,SAT,"San Antonio, TX",29.42,-98.49,1978,2.2436,4437.92,39.4361,185.0,11253.0
+V131-OKC,V131,Cedar Gate Foods,"Fargo, ND",46.88,-96.79,OKC,"Oklahoma City, OK",35.47,-97.52,931,2.4656,2295.43,23.6632,185.0,9700.0
+V131-ABQ,V131,Cedar Gate Foods,"Fargo, ND",46.88,-96.79,ABQ,"Albuquerque, NM",35.08,-106.65,1135,2.492,2828.44,28.568,185.0,9901.0
+V132-OKC,V132,Willow Creek Canning,"Sioux Falls, SD",43.55,-96.73,OKC,"Oklahoma City, OK",35.47,-97.52,661,2.6202,1731.96,19.4154,185.0,8921.0
+V132-MEM,V132,Willow Creek Canning,"Sioux Falls, SD",43.55,-96.73,MEM,"Memphis, TN",35.15,-90.05,803,2.4991,2006.76,22.5577,185.0,8896.0
+V133-MEM,V133,Iron Range Bakery,"Milwaukee, WI",43.04,-87.91,MEM,"Memphis, TN",35.15,-90.05,657,2.4899,1635.9,19.1933,185.0,8523.0
+V133-LIT,V133,Iron Range Bakery,"Milwaukee, WI",43.04,-87.91,LIT,"Little Rock, AR",34.75,-92.29,731,2.6332,1924.84,20.2214,185.0,9519.0
+V134-MEM,V134,Sandhill Provisions,"Cincinnati, OH",39.1,-84.51,MEM,"Memphis, TN",35.15,-90.05,483,2.5789,1245.61,16.2873,185.0,7648.0
+V134-OKC,V134,Sandhill Provisions,"Cincinnati, OH",39.1,-84.51,OKC,"Oklahoma City, OK",35.47,-97.52,893,2.3426,2091.9,22.2557,185.0,9399.0
+V135-MEM,V135,Coral Bay Mills,"Birmingham, AL",33.52,-86.8,MEM,"Memphis, TN",35.15,-90.05,256,3.1845,950.0,14.0941,185.0,6740.0
+V135-HOU,V135,Coral Bay Mills,"Birmingham, AL",33.52,-86.8,HOU,"Houston, TX",29.76,-95.37,669,2.4999,1672.4,19.5924,185.0,8536.0
+V136-MEM,V136,Maple Run Snacks,"Jackson, MS",32.3,-90.18,MEM,"Memphis, TN",35.15,-90.05,233,3.3347,950.0,11.8115,185.0,8043.0
+V136-SHV,V136,Maple Run Snacks,"Jackson, MS",32.3,-90.18,SHV,"Shreveport, LA",32.53,-93.75,246,3.1913,950.0,12.9563,185.0,7332.0
+V137-MEM,V137,Granite Peak Dairy,"Mobile, AL",30.69,-88.04,MEM,"Memphis, TN",35.15,-90.05,389,3.0313,1179.16,16.2912,185.0,7238.0
+V137-HOU,V137,Granite Peak Dairy,"Mobile, AL",30.69,-88.04,HOU,"Houston, TX",29.76,-95.37,522,2.619,1367.11,17.9991,185.0,7595.0
+V138-SAT,V138,Bramble Packing,"McAllen, TX",26.2,-98.23,SAT,"San Antonio, TX",29.42,-98.49,263,3.2286,950.0,12.3785,185.0,7675.0
+V138-HOU,V138,Bramble Packing,"McAllen, TX",26.2,-98.23,HOU,"Houston, TX",29.76,-95.37,356,3.0342,1080.18,14.5337,185.0,7432.0
+V139-OKC,V139,Stonebridge Beverages,"Amarillo, TX",35.22,-101.83,OKC,"Oklahoma City, OK",35.47,-97.52,287,2.9848,950.0,14.3778,185.0,6607.0
+V139-ABQ,V139,Stonebridge Beverages,"Amarillo, TX",35.22,-101.83,ABQ,"Albuquerque, NM",35.08,-106.65,321,2.9404,950.0,15.0778,185.0,6301.0
+V140-OKC,V140,Meadowlark Produce,"Tulsa, OK",36.15,-95.99,OKC,"Oklahoma City, OK",35.47,-97.52,115,4.2796,950.0,11.4168,185.0,8321.0
+V140-DAL,V140,Meadowlark Produce,"Tulsa, OK",36.15,-95.99,DAL,"Dallas, TX",32.78,-96.8,280,3.2885,950.0,14.4384,185.0,6580.0
